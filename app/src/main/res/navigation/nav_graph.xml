@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/task_fragment">
+    <fragment
+        android:id="@+id/archive_fragment"
+        android:name="com.example.trecker.Archive_fragment"
+        android:label="archive_fragment"
+        tools:layout="@layout/archive_fragment" >
+        <action
+            android:id="@+id/action_archive_fragment_to_task_fragment"
+            app:destination="@id/task_fragment" />
+        <action
+            android:id="@+id/action_archive_fragment_to_stat_fragment"
+            app:destination="@id/stat_fragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/task_fragment"
+        android:name="com.example.trecker.Task_fragment"
+        android:label="task_fragment" >
+        <action
+            android:id="@+id/action_task_fragment_to_calendar_fragment"
+            app:destination="@id/calendar_fragment" />
+        <action
+            android:id="@+id/action_task_fragment_to_archive_fragment"
+            app:destination="@id/archive_fragment" />
+        <action
+            android:id="@+id/action_task_fragment_to_add_fragment"
+            app:destination="@id/add_fragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/calendar_fragment"
+        android:name="com.example.trecker.Calendar_fragment"
+        android:label="calendar_fragment"
+        tools:layout="@layout/calendar_fragment" >
+        <action
+            android:id="@+id/action_calendar_fragment_to_task_fragment"
+            app:destination="@id/task_fragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/add_fragment"
+        android:name="com.example.trecker.Add_fragment"
+        android:label="add_fragment"
+        tools:layout="@layout/add_fragment" >
+        <action
+            android:id="@+id/action_add_fragment_to_task_fragment"
+            app:destination="@id/task_fragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/stat_fragment"
+        android:name="com.example.trecker.Stat_fragment"
+        android:label="stat_fragment"
+        tools:layout="@layout/stat_fragment" >
+        <action
+            android:id="@+id/action_stat_fragment_to_archive_fragment"
+            app:destination="@id/archive_fragment" />
+    </fragment>
+</navigation>
